@@ -1,10 +1,10 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Simple git worktree manager",
   "homepage": "https://github.com/silasvasconcelos/simple-git-worktreee",
   "license": "MIT",
-  "url": "https://github.com/silasvasconcelos/simple-git-worktreee/releases/download/v1.1.0/simple-git-worktree-v1.1.0.zip",
-  "hash": "72f68180e7a28252f29548f7b8c804a7bc49469486633c24bff6edbc8acab39b",
+  "url": "https://github.com/silasvasconcelos/simple-git-worktreee/releases/download/v1.2.0/simple-git-worktree-v1.2.0.zip",
+  "hash": "bc6d32a58b0d803e17ef33d55091e66937038c9410bb3938047de6a9c2016b77",
   "bin": "bin/git-wt",
   "post_install": "git config --global alias.wt '!git-wt'"
 }
